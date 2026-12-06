@@ -4,6 +4,17 @@ All notable changes to Rumah are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-06
+
+### Added
+
+- Suite control panel: start/stop all services from the Rumah page.
+- PC to phone notifications (permission button + web notifications).
+
+### Fixed
+
+- HTML validation: explicit `type="button"` on the control buttons.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added
