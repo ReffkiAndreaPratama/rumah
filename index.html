@@ -15,7 +15,7 @@
   <header class="topbar">
     <div class="wordmark"><span class="led" id="netLed"></span>RUMAH<span class="dim">/LAUNCHER</span></div>
     <div class="header-right">
-      <button class="chip" id="settingsBtn">⚙ Host</button>
+      <button class="chip" id="settingsBtn" type="button">⚙ Host</button>
       <span class="clock" id="clock">--:--</span>
     </div>
   </header>
@@ -33,7 +33,7 @@
     <form method="dialog" class="host-form">
       <h2>Alamat Host</h2>
       <label for="hostInput">IP atau nama host PC</label>
-      <input id="hostInput" placeholder="192.168.1.36" autocomplete="off">
+      <input id="hostInput" type="text" placeholder="192.168.1.36" autocomplete="off">
       <p class="hint">Contoh: <code>192.168.1.36</code> - tanpa <code>http://</code> dan tanpa port.</p>
       <div class="dialog-actions">
         <button value="cancel" class="btn btn-ghost" type="submit">Batal</button>
