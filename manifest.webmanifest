@@ -1,0 +1,12 @@
+{
+  "name": "Rumah - Semua Tool",
+  "short_name": "Rumah",
+  "description": "Launcher semua tool PC, HP, dan IoT di jaringan rumah",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#f3efe6",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

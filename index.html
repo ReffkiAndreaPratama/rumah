@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3efe6">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Rumah · Semua Tool</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wordmark"><span class="led" id="netLed"></span>RUMAH<span class="dim">/LAUNCHER</span></div>
+    <div class="header-right">
+      <button class="chip" id="settingsBtn">⚙ Host</button>
+      <span class="clock" id="clock">--:--</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="lead" id="hostLine">Host: …</p>
+    <div class="grid" id="grid"></div>
+    <p class="hint">
+      Status hijau = service merespons. Tool lain di jaringan yang sama bisa dibuka dari sini.
+      Ubah alamat host lewat tombol <b>Host</b> jika IP PC berubah.
+    </p>
+  </main>
+
+  <dialog id="hostDialog">
+    <form method="dialog" class="host-form">
+      <h2>Alamat Host</h2>
+      <label for="hostInput">IP atau nama host PC</label>
+      <input id="hostInput" placeholder="192.168.1.36" autocomplete="off">
+      <p class="hint">Contoh: <code>192.168.1.36</code> - tanpa <code>http://</code> dan tanpa port.</p>
+      <div class="dialog-actions">
+        <button value="cancel" class="btn btn-ghost" type="submit">Batal</button>
+        <button value="save" class="btn" type="submit">Simpan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
