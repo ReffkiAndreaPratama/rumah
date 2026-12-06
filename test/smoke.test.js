@@ -47,7 +47,7 @@ require(path.join(__dirname, '..', 'app.js'));
 setTimeout(() => {
   assert.match(getElement('#clock').textContent, /^\d{2}:\d{2}$/, 'clock renders HH:MM');
   assert.strictEqual(getElement('#hostLine').textContent, 'Host: 127.0.0.1', 'host line shows location hostname');
-  assert.strictEqual((getElement('#grid').innerHTML.match(/class="service-card"/g) || []).length, 7, '7 service cards render');
+  assert.strictEqual((getElement('#grid').innerHTML.match(/class="service-card"/g) || []).length, 10, '10 service cards render');
   assert.strictEqual(getElement('#netLed').className, 'led off', 'status LED is off when nothing responds');
   console.log('rumah smoke test: OK');
 }, 100);
