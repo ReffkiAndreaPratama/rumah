@@ -22,7 +22,26 @@
 
   <main class="wrap">
     <p class="lead" id="hostLine">Host: …</p>
+
+    <section class="suite-panel">
+      <div class="suite-head">
+        <span class="suite-title">Kontrol Suite</span>
+        <div class="row">
+          <button class="btn btn-small" id="startAllBtn">Nyalakan semua</button>
+          <button class="btn btn-small btn-ghost" id="stopAllBtn">Matikan semua</button>
+          <button class="btn btn-small btn-ghost" id="notifPermBtn">Notifikasi</button>
+        </div>
+      </div>
+      <div class="suite-list" id="suiteList"><p class="empty">Menyambung ke Rumah Suite…</p></div>
+    </section>
+
     <div class="grid" id="grid"></div>
+
+    <section class="notif-feed">
+      <span class="feed-title">Notifikasi PC</span>
+      <div id="notifFeed"><p class="empty">Belum ada.</p></div>
+    </section>
+
     <p class="hint">
       Status hijau = service merespons. Tool lain di jaringan yang sama bisa dibuka dari sini.
       Ubah alamat host lewat tombol <b>Host</b> jika IP PC berubah.
@@ -34,6 +53,10 @@
       <h2>Alamat Host</h2>
       <label for="hostInput">IP atau nama host PC</label>
       <input id="hostInput" type="text" placeholder="192.168.1.36" autocomplete="off">
+      <label for="suitePortInput">Port Rumah Suite API</label>
+      <input id="suitePortInput" type="text" placeholder="8096" autocomplete="off">
+      <label for="toolboxPortInput">Port PC Toolbox</label>
+      <input id="toolboxPortInput" type="text" placeholder="8740" autocomplete="off">
       <p class="hint">Contoh: <code>192.168.1.36</code> - tanpa <code>http://</code> dan tanpa port.</p>
       <div class="dialog-actions">
         <button value="cancel" class="btn btn-ghost" type="submit">Batal</button>

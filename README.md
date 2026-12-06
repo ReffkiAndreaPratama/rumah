@@ -52,3 +52,11 @@ CORS message when a service is not running).
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+## Kontrol suite & notifikasi (v2)
+
+- Panel **Kontrol Suite** menampilkan status tiap layanan dari Rumah Suite API
+  (port 8096) dengan tombol **Nyalakan semua / Matikan semua**.
+- **Notifikasi PC → HP**: halaman memantau notifikasi dari PC Toolbox dan
+  menampilkannya sebagai toast; tombol **Notifikasi** meminta izin notifikasi browser.
+- Port suite dan toolbox bisa diubah di dialog **Host**.
