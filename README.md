@@ -7,6 +7,8 @@
 One page to open every tool on the home network: stream deck, toolbox,
 IOT hub, family board, photo backup, voice assistant, and ROM launcher.
 
+![Screenshot](docs/screenshot.png)
+
 *Versi Bahasa Indonesia: [README.id.md](README.id.md)*
 
 ## Features

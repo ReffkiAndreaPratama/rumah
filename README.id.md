@@ -7,6 +7,8 @@
 Satu halaman untuk membuka semua tool di jaringan rumah: stream deck, toolbox,
 IOT hub, family board, photo backup, voice assistant, dan ROM launcher.
 
+![Screenshot](docs/screenshot.png)
+
 *English version: [README.md](README.md)*
 
 ## Fitur
